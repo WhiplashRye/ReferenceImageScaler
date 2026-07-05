@@ -1,0 +1,12 @@
+# UE Plugin - compiled output (regenerated on build, no need to version)
+Binaries/
+Intermediate/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,17 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "Reference Image Scaler",
+	"Description": "Level design helper: click two points on a reference image, enter a real-world distance, and the tool scales the image plane to match.",
+	"Category": "Level Design",
+	"CreatedBy": "",
+	"EngineVersion": "5.4.0",
+	"Modules": [
+		{
+			"Name": "ReferenceImageScaler",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
