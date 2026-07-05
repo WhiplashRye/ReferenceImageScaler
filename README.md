@@ -4,7 +4,7 @@
 
 **[English](#english) | [中文](#中文)**
 
-![UE Version](https://img.shields.io/badge/Unreal%20Engine-5.4-blue?logo=unrealengine) ![Language](https://img.shields.io/badge/C%2B%2B-Editor%20Plugin-orange)
+![UE Version](https://img.shields.io/badge/Unreal%20Engine-5.3--5.7-blue?logo=unrealengine) ![Language](https://img.shields.io/badge/C%2B%2B-Editor%20Plugin-orange)
 
 </div>
 
@@ -29,7 +29,7 @@ An Unreal Engine 5 editor plugin for level designers. Mark two points on a refer
 
 ### Requirements
 
-- Unreal Engine 5.4
+- Unreal Engine 5.3 – 5.7 (tested on all versions)
 - A C++ project (or a Blueprint project with C++ support added)
 - Visual Studio 2022 with the "Game development with C++" workload
 
@@ -101,7 +101,7 @@ MIT License — free to use, modify, and distribute.
 
 ### 环境要求
 
-- Unreal Engine 5.4
+- Unreal Engine 5.3 – 5.7（所有版本均已测试）
 - C++ 项目（或已添加 C++ 支持的蓝图项目）
 - Visual Studio 2022，需安装"使用 C++ 的游戏开发"工作负载
 
